@@ -1,0 +1,2 @@
+Fix the implementation in sources/fsm.sv.
+Ensure correct behavior for all possible input sequences.
