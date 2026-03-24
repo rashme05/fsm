@@ -34,8 +34,10 @@ always_comb begin
         end
 
         BUSY: begin
-            if (ready)
-                next_state = DONE
+            if (!valid)
+                next_state = IDLE; 
+            else if (ready)
+                next_state = DONE;
         end
 
         DONE: begin
